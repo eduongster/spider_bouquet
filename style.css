@@ -1,0 +1,60 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: #120c18;
+  color: #e9dfe6;
+  font-family: "Courier New", Courier, monospace;
+}
+
+canvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  image-rendering: pixelated;
+  cursor: grab;
+  touch-action: none;
+}
+
+canvas.grabbing {
+  cursor: grabbing;
+}
+
+.caption {
+  position: fixed;
+  left: 28px;
+  bottom: 24px;
+  pointer-events: none;
+  user-select: none;
+}
+
+.kanji {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Songti SC", serif;
+  font-size: 26px;
+  letter-spacing: 0.25em;
+  color: #ff3b4f;
+  text-shadow: 2px 2px 0 #4a0f1c;
+}
+
+.sub {
+  margin-top: 4px;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: lowercase;
+  color: rgba(233, 223, 230, 0.55);
+}
+
+.hint {
+  position: fixed;
+  right: 28px;
+  bottom: 26px;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: rgba(233, 223, 230, 0.4);
+  pointer-events: none;
+  user-select: none;
+}
